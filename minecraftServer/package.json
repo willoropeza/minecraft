@@ -10,24 +10,24 @@
     "format:check": "prettier --check ."
   },
   "devDependencies": {
-    "@aws-sdk/client-ec2": "^3.1148.0",
-    "@aws-sdk/client-ecs": "^3.1148.0",
-    "@aws-sdk/client-route-53": "^3.1148.0",
-    "@swc/core": "^1.15.0",
+    "@aws-sdk/client-ec2": "^3.1189.0",
+    "@aws-sdk/client-ecs": "^3.1189.0",
+    "@aws-sdk/client-route-53": "^3.1189.0",
+    "@swc/core": "^1.16.30",
     "@swc/jest": "^0.2.39",
-    "@types/aws-lambda": "^8.10.164",
+    "@types/aws-lambda": "^8.10.165",
     "@types/jest": "^30",
-    "@types/node": "^24.10.1",
-    "aws-cdk": "2.1145.0",
+    "@types/node": "^24.19.5",
+    "aws-cdk": "2.1150.0",
     "aws-sdk-client-mock": "^4.1.0",
     "esbuild": "^0.28.2",
-    "jest": "^30",
-    "prettier": "3.9.10",
-    "tsx": "^4.23.0",
+    "jest": "^30.5.2",
+    "prettier": "3.10.2",
+    "tsx": "^4.23.15",
     "typescript": "~7.0.2"
   },
   "dependencies": {
-    "aws-cdk-lib": "^2.272.0",
-    "constructs": "^10.5.0"
+    "aws-cdk-lib": "^2.279.0",
+    "constructs": "^10.8.1"
   }
 }

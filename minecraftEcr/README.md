@@ -43,11 +43,11 @@ test/                                         Jest assertions on the synthesized
 
 ## Configuration (`cdk.json` context)
 
-| Key                | Example           | Notes                                                                                                                                    |
-| ------------------ | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| `minecraftVersion` | `26.3`            | Never downgrade: a world opened by a newer version won't load in an older one                                                            |
-| `itzgImageTag`     | `2026.9.2-java25` | Pinned itzg release; 26.x needs a `java25` tag                                                                                           |
-| `imageRevision`    | `1`               | **Bump on every image change** (Dockerfile edit or version bump). Reusing a revision fails the deploy because version tags are immutable |
+| Key                | Example            | Notes                                                                                                                                    |
+| ------------------ | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `minecraftVersion` | `26.3`             | Never downgrade: a world opened by a newer version won't load in an older one                                                            |
+| `itzgImageTag`     | `2026.12.0-java25` | Pinned itzg release; 26.x needs a `java25` tag                                                                                           |
+| `imageRevision`    | `1`                | **Bump on every image change** (Dockerfile edit or version bump). Reusing a revision fails the deploy because version tags are immutable |
 
 ## Commands
 

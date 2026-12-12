@@ -16,8 +16,8 @@
   },
   "context": {
     "minecraftVersion": "26.3",
-    "itzgImageTag": "2026.9.2-java25",
-    "imageRevision": "2",
+    "itzgImageTag": "2026.12.0-java25",
+    "imageRevision": "3",
     "@aws-cdk-containers/ecs-service-extensions:enableDefaultLogDriver": true,
     "@aws-cdk/aws-apigateway:authorizerChangeDeploymentLogicalId": true,
     "@aws-cdk/aws-apigateway:disableCloudWatchRole": true,
